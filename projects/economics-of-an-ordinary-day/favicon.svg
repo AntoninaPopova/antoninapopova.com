@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+    <!-- Background -->
+    <rect width="64" height="64" rx="5" fill="#f2f3f6"></rect>
+
+    <!-- Paid work -->
+    <g fill="#2448d8">
+        <rect x="10" y="19" width="29" height="10"></rect>
+        <rect x="10" y="35" width="15" height="10"></rect>
+    </g>
+
+    <!-- Unpaid work -->
+    <g fill="#ee785d">
+        <rect x="39" y="19" width="15" height="10"></rect>
+        <rect x="25" y="35" width="29" height="10"></rect>
+    </g>
+
+</svg>
