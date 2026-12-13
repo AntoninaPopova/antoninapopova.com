@@ -12,6 +12,7 @@
     >
 
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 
 <body>
@@ -28,7 +29,7 @@
 
         <nav class="site-nav">
             <a href="#projects">Projects</a>
-            <a href="#experiments">Experiments</a>
+            <a href="#notebook">Notebook</a>
             <a href="#about">About</a>
             <a href="#work-with-me">Work With Me</a>
             <a href="#contact">Contact</a>
@@ -43,16 +44,16 @@
 
         <section class="intro">
 
-            <p class="eyebrow">ECONOMICS · RESEARCH · VISUALISATION</p>
+            <p class="eyebrow">ECONOMICS · DATA SCIENCE · INFORMATION DESIGN</p>
 
             <h1>
-                I turn economic and social research into
+                I turn economic and social questions into
                 <em>visual stories.</em>
             </h1>
 
             <p class="intro-text">
                 I am an economist working at the intersection of
-                research, data visualisation and information design.
+                research, data science and information design.
                 I am interested in how data can help us see familiar
                 questions differently.
             </p>
@@ -76,7 +77,39 @@
                 <div class="project-content">
 
                     <p class="project-type">
-                        DIGITAL REPORT · ECONOMICS · TIME USE
+                        DIGITAL REPORT · PUBLIC POLICY · NATURAL LANGUAGE PROCESSING
+                    </p>
+
+                    <h3>
+                        What Institutions Talk About
+                    </h3>
+
+                    <p>
+                        A computational exploration of a decade of World Bank discourse, 
+                        using natural language processing to identify thematic priorities and 
+                        relationships across 6,877 publications.
+                    </p>
+
+                    <a  href="#" 
+                        class="project-link" 
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Coming soon →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+             <article class="project">
+
+                <div class="project-number">02</div>
+
+                <div class="project-content">
+
+                    <p class="project-type">
+                        DIGITAL REPORT · TIME USE · ECONOMIC VALUATION
                     </p>
 
                     <h3>
@@ -102,12 +135,12 @@
 
             <article class="project">
 
-                <div class="project-number">02</div>
+                <div class="project-number">03</div>
 
                 <div class="project-content">
 
                     <p class="project-type">
-                        DATA STORY · INTERACTIVE VISUALISATION
+                        DATA STORY · PERSONAL GEOGRAPHY · SPATIAL ANALYSIS
                     </p>
 
                     <h3>
@@ -134,39 +167,150 @@
         </section>
 
 
-        <!-- EXPERIMENTS -->
+        
+        <!-- NOTEBOOK -->
 
-        <section id="experiments" class="section experiments">
+        <section id="notebook" class="section notebook">
 
             <div class="section-heading">
                 <p class="eyebrow">02</p>
-                <h2>Experiments</h2>
+                <h2>Notebook</h2>
             </div>
 
             <p class="section-intro">
-                Small investigations, visual exercises and ideas in progress.
-                Not everything here is meant to become a finished project.
+                An ongoing collection of essays, 
+                research notes and experiments exploring economics, 
+                data science and information design.
             </p>
 
-            <div class="experiment-list">
 
-                <a  href="experiments/book-shelf/index.html" class="experiment"
-                    target="_blank" rel="noopener noreferrer">
-                    <span>01</span>
-                    <span>The Books on My Shelf</span>
-                    <span>→</span>
-                </a>
+            <!-- NOTEBOOK FILTERS 
 
-                <a  href="experiments/average-person/index.html" class="experiment" 
-                    target="_blank" rel="noopener noreferrer">
-                    <span>02</span>
-                    <span>The Average Person Doesn't Exist</span>
-                    <span>→</span>
-                </a>
+            When adding publications, use these exact category identifiers:
+                Displayed category	data-category value
+                Economy & Society	economy-society
+                Data & Measurement	data-measurement
+                Research & Methods	research-methods
+                Visual Thinking	visual-thinking
+
+                The publication format — 
+                Essay, Note, Experiment, Research Note or Methodological Note 
+                — is independent of the category. 
+                You can change it freely without affecting the filtering.
+            -->
+            <div class="notebook-filters"
+                role="group"
+                aria-label="Filter notebook publications"
+                hidden>
+
+                <button type="button"
+                        class="notebook-filter active"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All
+                </button>
+
+                <button type="button"
+                        class="notebook-filter"
+                        data-filter="economy-society"
+                        aria-pressed="false">
+                    Economy &amp; Society
+                </button>
+
+                <button type="button"
+                        class="notebook-filter"
+                        data-filter="data-measurement"
+                        aria-pressed="false">
+                    Data &amp; Measurement
+                </button>
+
+                <button type="button"
+                        class="notebook-filter"
+                        data-filter="research-methods"
+                        aria-pressed="false">
+                    Research &amp; Methods
+                </button>
+
+                <button type="button"
+                        class="notebook-filter"
+                        data-filter="visual-thinking"
+                        aria-pressed="false">
+                    Visual Thinking
+                </button>
 
             </div>
 
+
+            
+            <!-- NOTEBOOK PUBLICATIONS -->
+
+            <div class="notebook-list">
+
+                <!-- PUBLICATION 01 -->
+
+                <article class="notebook-entry"
+                        data-category="visual-thinking">
+
+                    <a href="experiments/book-shelf/index.html"
+                    class="notebook-link">
+
+                        <div class="notebook-content">
+
+                            <h3>The Books on My Shelf</h3>
+
+                            <p class="notebook-description">
+                                A small experiment in looking at
+                                a personal collection as data.
+                            </p>
+
+                        </div>
+
+                        <span class="notebook-arrow"
+                            aria-hidden="true">→</span>
+
+                    </a>
+
+                </article>
+
+
+                <!-- PUBLICATION 02 -->
+
+                <article class="notebook-entry"
+                        data-category="data-measurement">
+
+                    <a href="experiments/average-person/index.html"
+                    class="notebook-link">
+
+                        <div class="notebook-content">
+
+                            <h3>The Average Person Doesn't Exist</h3>
+
+                            <p class="notebook-description">
+                                A reflection on statistical averages
+                                and individual experience.
+                            </p>
+
+                        </div>
+
+                        <span class="notebook-arrow"
+                            aria-hidden="true">→</span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+
+
+            <!-- EMPTY CATEGORY MESSAGE -->
+
+            <p class="notebook-empty" role="status" hidden>
+                No publications in this category yet.
+            </p>
+
         </section>
+
 
 
         <!-- ABOUT -->
@@ -187,20 +331,22 @@
 
                 <p>
                     My professional background is in economic research, statistics and data analysis. 
-                    Today, I combine this analytical expertise with visualisation and information design 
-                    to make complex evidence more accessible, interpretable and memorable.
+                    Today, I extend this analytical foundation through data science, 
+                    computational research methods and information design. 
+                    I am particularly interested in how these disciplines can expand the ways 
+                    we collect evidence, investigate complex questions and communicate knowledge.
                 </p>
 
                 <p>
-                    I am interested in the ways societies shape people — through economies, institutions, borders, 
-                    culture and ideas — and in what happens when those systems change. 
+                    I am interested in the ways societies shape people — through economies, institutions, 
+                    borders, culture and ideas — and in what happens when those systems change. 
                     Much of my work begins with a question about the world around us, 
                     often exploring the gap between what we assume and what the data reveal.
                 </p>
 
                 <p>
-                    This website presents a selection of my independent work at the intersection of economics, 
-                    data and information design.
+                    This website presents a selection of my independent research, methodological explorations and 
+                    experiments at the intersection of economics, data science and information design.
                 </p>
 
                 <a href="https://www.linkedin.com/in/antoninapopova/"
@@ -225,9 +371,9 @@
             </div>
 
             <p class="section-intro">
-                I work with research-driven organisations, teams and individuals on economic and social data projects. 
-                I can support a specific stage of a project or develop it from initial data collection and analysis 
-                through to visualisation and digital publication.
+                I work with organisations, teams and individuals on economic and social research. C
+                ombining economic analysis, data science and information design, 
+                I support projects from data collection through to visualisation and digital publication.
             </p>
 
             <div class="work-list">
@@ -238,12 +384,13 @@
 
                     <div class="work-item-content">
 
-                        <h3>Data collection &amp; preparation</h3>
+                        <h3>Data collection &amp; engineering</h3>
 
                         <p>
-                            Finding, extracting and combining data from multiple sources. 
-                            Cleaning, harmonising and structuring datasets to make them suitable 
-                            for analysis and visualisation.
+                            Finding, extracting and integrating data from multiple sources, 
+                            including structured datasets, web sources and textual documents. 
+                            Cleaning, harmonising and transforming data into reliable, 
+                            research-ready datasets.
                         </p>
 
                     </div>
@@ -257,12 +404,13 @@
 
                     <div class="work-item-content">
 
-                        <h3>Applied research &amp; data analysis</h3>
+                        <h3>Economic research &amp; data science</h3>
 
                         <p>
-                            Exploring economic and social questions through data — 
-                            identifying patterns, developing indicators, making comparisons 
-                            and modelling alternative scenarios.
+                            Investigating economic and social questions through statistical 
+                            and computational methods. 
+                            Identifying patterns and relationships, developing indicators, 
+                            analysing textual data and exploring alternative scenarios.
                         </p>
 
                     </div>
@@ -280,8 +428,7 @@
 
                         <p>
                             Designing static and interactive visualisations, 
-                            maps and diagrams that make complex data easier to understand, 
-                            interpret and explore.
+                            maps and diagrams that make complex evidence easier to understand, interpret and explore.
                         </p>
 
                     </div>
@@ -295,12 +442,12 @@
 
                     <div class="work-item-content">
 
-                        <h3>Digital reports &amp; visual storytelling</h3>
+                        <h3>Digital research publications</h3>
 
                         <p>
-                            Developing standalone digital publications that combine research, 
-                            analysis, editorial narrative and interactive visualisation to communicate 
-                            findings to a wider audience.
+                            Developing standalone digital publications that integrate original research, 
+                            data analysis, editorial narrative and interactive visualisation to 
+                            communicate complex findings.
                         </p>
 
                     </div>

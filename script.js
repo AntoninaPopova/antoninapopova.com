@@ -1,4 +1,17 @@
+
 document.addEventListener("DOMContentLoaded", function () {
+
+    initialiseMobileNavigation();
+    initialiseNotebookFilters();
+
+});
+
+
+/* --------------------------------------------------
+   MOBILE NAVIGATION
+-------------------------------------------------- */
+
+function initialiseMobileNavigation() {
 
     const menuToggle = document.querySelector(".menu-toggle");
     const siteNav = document.querySelector(".site-nav");
@@ -8,6 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
+
     menuToggle.addEventListener("click", function () {
 
         siteNav.classList.toggle("open");
@@ -15,6 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const isOpen = siteNav.classList.contains("open");
 
         menuToggle.setAttribute("aria-expanded", isOpen);
+
         menuToggle.setAttribute(
             "aria-label",
             isOpen ? "Close menu" : "Open menu"
@@ -36,4 +51,97 @@ document.addEventListener("DOMContentLoaded", function () {
 
     });
 
-});
+}
+
+
+/* --------------------------------------------------
+   NOTEBOOK FILTERS
+-------------------------------------------------- */
+
+function initialiseNotebookFilters() {
+
+    const notebook = document.querySelector("#notebook");
+
+    if (!notebook) {
+        return;
+    }
+
+    const filterGroup = notebook.querySelector(".notebook-filters");
+
+    const filters = notebook.querySelectorAll(".notebook-filter");
+
+    const entries = notebook.querySelectorAll(".notebook-entry");
+
+    const emptyMessage = notebook.querySelector(".notebook-empty");
+
+    if (!filterGroup || !filters.length || !emptyMessage) {
+        return;
+    }
+
+
+    function applyFilter(selectedCategory) {
+
+        let visibleCount = 0;
+
+
+        // Update the active filter
+
+        filters.forEach(function (filter) {
+
+            const isActive =
+                filter.dataset.filter === selectedCategory;
+
+            filter.classList.toggle("active", isActive);
+
+            filter.setAttribute(
+                "aria-pressed",
+                String(isActive)
+            );
+
+        });
+
+
+        // Show or hide publications
+
+        entries.forEach(function (entry) {
+
+            const matchesCategory =
+                selectedCategory === "all" ||
+                entry.dataset.category === selectedCategory;
+
+            entry.hidden = !matchesCategory;
+
+            if (matchesCategory) {
+                visibleCount++;
+            }
+
+        });
+
+
+        // Display the empty category message
+
+        emptyMessage.hidden = visibleCount !== 0;
+
+    }
+
+
+    // Listen for filter selection
+
+    filters.forEach(function (filter) {
+
+        filter.addEventListener("click", function () {
+
+            applyFilter(filter.dataset.filter);
+
+        });
+
+    });
+
+
+    // Initialise the Notebook
+
+    applyFilter("all");
+
+    filterGroup.hidden = false;
+
+}
